@@ -20,7 +20,7 @@ const photos = [
   { src: "/images/photography/couch.jpg", label: "Airbnb property in Washington, D.C." },
   { src: "/images/photography/oven.jpg", label: "Airbnb property in Washington, D.C." },
   { src: "/images/photography/sink.jpg", label: "Airbnb property in Washington, D.C." },
-  { src: "/images/photography/balcony.jpg", label: "Airbnb property in Washington, D.C." },
+  { src: "/images/photography/balcony.JPG", label: "Airbnb property in Washington, D.C." },
   { src: "/images/photography/frenchbuilding1.jpg", label: "Exterior of Airbnb property in Strasbourg, France" },
   { src: "/images/photography/frenchbuilding2.jpg", label: "Exterior of Airbnb property in Strasbourg, France" },
   { src: "/images/photography/frenchwindow.jpg", label: "Interior of Airbnb property in Strasbourg, France" },
