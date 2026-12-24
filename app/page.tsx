@@ -89,7 +89,7 @@ export default function Home() {
             <a
               href="mailto:graceecodella@gmail.com?subject=Photography Inquiry from [Your Property/Name]"
               className="border border-[#2B211C] px-6 py-3 rounded-sm text-sm"
-            >
+            >s
               Inquire
             </a>
           </div>
