@@ -45,17 +45,14 @@ export default function Photography() {
       <header className="flex items-center justify-between px-10 py-6 border-b border-[#2B211C]/10">
         <a
           href="/"
-          className="text-lg"
+          className="text-lg opacity-85 border-amber-800/70 border-2 p-2 rounded-md"
           style={{ fontFamily: "var(--font-display)" }}
         >
-          Grace Codella
+          GC
         </a>
         <nav className="flex gap-8 text-sm">
-          <a href="/#work">Work</a>
+          <a href="/photography" className="text-[#B0553E]">Portfolio</a>
           <a href="/about">About</a>
-          <a href="/photography" className="text-[#B0553E]">
-            Photography
-          </a>
           <a href="/#contact">Contact</a>
         </nav>
       </header>
@@ -66,7 +63,7 @@ export default function Photography() {
           className="text-4xl leading-tight"
           style={{ fontFamily: "var(--font-display)" }}
         >
-          Photography
+          Portfolio
         </h1>
         <p className="mt-4 text-[#2B211C]/70 leading-relaxed">
           I am a boutique stays and travel photographer based in Washington, D.C. I am passionate about capturing images that draw the 
