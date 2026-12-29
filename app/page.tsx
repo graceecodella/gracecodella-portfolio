@@ -103,6 +103,7 @@ export default function Home() {
               fill
               priority
               quality={90}
+              sizes="(min-width: 768px) 50vw, 100vw"
               className="object-cover"
             />
           </div>
@@ -134,6 +135,7 @@ export default function Home() {
                   alt={photo.label}
                   fill
                   quality={90}
+                  sizes="(min-width: 768px) 33vw, (min-width: 640px) 50vw, 100vw"
                   className="object-cover hover:scale-[1.02] transition-transform duration-300"
                 />
               </button>
