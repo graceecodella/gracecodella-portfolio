@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Grace Codella's Portfolio",
-  description: "Grace Codella's Portfolio website repo, bootstrapped by create next app",
+  title: "Grace Codella Photography",
+  description: "Grace Codella's Photography website repo, bootstrapped by create next app",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
