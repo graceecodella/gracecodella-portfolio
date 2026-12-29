@@ -63,7 +63,7 @@ export default function Home() {
       </header>
 
       {/* Hero */}
-      <section className="grid md:grid-cols-2 gap-12 items-center px-10 py-20 max-w-8xl mx-auto">
+      <section className="grid md:grid-cols-2 gap-12 items-center px-10 py-20 max-w-[1400px] mx-auto">
         <div>
           <p className="text-sm text-[#B0553E] mb-4">
             Boutique stays &amp; travel photography · Washington, D.C.
