@@ -63,22 +63,21 @@ export default function Home() {
       </header>
 
       {/* Hero */}
-      <section className="grid md:grid-cols-2 gap-12 items-center px-10 py-20 max-w-6xl mx-auto">
+      <section className="grid md:grid-cols-2 gap-12 items-center px-10 py-20 max-w-8xl mx-auto">
         <div>
           <p className="text-sm text-[#B0553E] mb-4">
             Boutique stays &amp; travel photography · Washington, D.C.
           </p>
           <h1
-            className="text-5xl leading-[1.1]"
+            className="text-5xl leading-[1.1] mb-4"
             style={{ fontFamily: "var(--font-display)" }}
           >
             Photography that makes you feel like you&apos;ve{" "}
-            <span className="text-[#B0553E]">already been there.</span>
+            already been there.
           </h1>
-          <p className="mt-6 text-[#2B211C]/70 max-w-md leading-relaxed">
-            Warm light, cozy corners, and gorgeous spaces that might
-            otherwise be missed.
-          </p>
+          <small className="mt-6 text-[#2B211C]/70 max-w-md leading-relaxed">
+            NATURAL PHOTOGRAPHY FOR AIRBNBS, HOTELS, AND MORE
+          </small>
           <div className="mt-8 flex gap-4">
             <a
               href="#work"
